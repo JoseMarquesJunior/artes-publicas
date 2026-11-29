@@ -1,32 +1,32 @@
 {
-  "atualizadoEm": "2026-11-28T17:05:07.603Z",
-  "total": 5633,
-  "totalNovos": 3,
-  "totalAtualizados": 42,
+  "atualizadoEm": "2026-11-29T14:30:11.763Z",
+  "total": 5441,
+  "totalNovos": 0,
+  "totalAtualizados": 43,
   "removidos": {
-    "antigos": 19,
+    "antigos": 20,
     "foraDoFiltro": 0,
-    "reprovadosAntigos": 1,
+    "reprovadosAntigos": 191,
     "duplicadosConhecidos": 0
   },
   "migrados": 0,
   "base": {
-    "aprovados": 735,
-    "reprovados": 1867,
+    "aprovados": 734,
+    "reprovados": 1676,
     "duvidas": 689,
     "pendentes": 2342
   },
   "porAcionavel": {
-    "aberta": 817,
+    "aberta": 808,
     "fluxo-continuo": 49,
-    "encerrada": 1334,
-    "radar": 3433,
-    "prazoDesconhecido": 184
+    "encerrada": 1266,
+    "radar": 3318,
+    "prazoDesconhecido": 183
   },
   "porAcionavelAprovados": {
-    "aberta": 119,
+    "aberta": 118,
     "fluxo-continuo": 10,
-    "abertasMG": 123,
+    "abertasMG": 122,
     "encerrada": 205,
     "radar": 401
   },
@@ -36,7 +36,7 @@
       "enviar-obra": 39,
       "prestar-servico": 520,
       "formacao": 7,
-      "residencia": 142,
+      "residencia": 141,
       "outro": 1
     },
     "D": {
@@ -49,7 +49,7 @@
     },
     "abertasS": {
       "inscrever-projeto": 9,
-      "residencia": 103,
+      "residencia": 102,
       "enviar-obra": 6,
       "formacao": 5,
       "prestar-servico": 6
@@ -57,9 +57,9 @@
   },
   "porTipo": {
     "contratacao": {
-      "total": 5188,
+      "total": 4997,
       "S": 536,
-      "N": 1850,
+      "N": 1659,
       "D": 588,
       "pendente": 2214
     },
@@ -92,8 +92,8 @@
       "pendente": 9
     },
     "residencia": {
-      "total": 155,
-      "S": 143,
+      "total": 154,
+      "S": 142,
       "N": 0,
       "D": 5,
       "pendente": 7
@@ -109,7 +109,7 @@
       "observacao": null,
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "naBase": 5183,
+      "naBase": 4992,
       "aprovadosNaBase": 533
     },
     {
@@ -309,7 +309,7 @@
       "erro": null,
       "fases": 0,
       "paginas": 2,
-      "novos": 1,
+      "novos": 0,
       "naBase": 46,
       "aprovadosNaBase": 9
     },
@@ -478,8 +478,8 @@
       "observacao": "Lista mundial de chamadas de residências, em inglês; a IA mantém o título original e resume em português. Só 20 chamadas novas por rodada.",
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "naBase": 171,
-      "aprovadosNaBase": 137
+      "naBase": 170,
+      "aprovadosNaBase": 136
     },
     {
       "fonte": "mapas:ce",
@@ -534,20 +534,20 @@
       "bloqueadoNoCI": true,
       "puladaNestaExecucao": false,
       "lidos": 24,
-      "candidatos": 2,
-      "requisicoes": 3,
+      "candidatos": 0,
+      "requisicoes": 1,
       "erro": null,
       "paginasLidas": 1,
-      "linksSeguidos": 2,
-      "jaConhecidos": 20,
-      "editaisExtraidos": 2,
+      "linksSeguidos": 0,
+      "jaConhecidos": 24,
+      "editaisExtraidos": 0,
       "limitados": 0,
       "erros": [],
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
       "custoUsd": 0,
-      "novos": 2,
+      "novos": 0,
       "naBase": 43,
       "aprovadosNaBase": 24
     }
@@ -567,7 +567,7 @@
     "tokensSaida": 0,
     "custoUsd": 0,
     "porTipo": {},
-    "candidatosNestaExecucao": 64,
+    "candidatosNestaExecucao": 62,
     "extracao": {
       "modelo": "claude-haiku-5-5",
       "ativo": false,
@@ -631,7 +631,7 @@
   },
   "periodoPncp": null,
   "retencaoDias": 365,
-  "duracaoSegundos": 12,
+  "duracaoSegundos": 7,
   "instituicoes": {
     "pendentesNestaExecucao": 51,
     "custoPrevistoUsd": 0.0306,
@@ -643,11 +643,11 @@
   "erros": [],
   "errosPorFonte": {},
   "fundidoCom": {
-    "atualizadoEm": "2026-11-28T15:27:21.747Z",
-    "registrosDaBase": 5631,
-    "acrescentados": 3,
-    "substituidos": 0,
-    "removidosMantidos": 1,
+    "atualizadoEm": "2026-11-28T17:05:07.603Z",
+    "registrosDaBase": 5633,
+    "acrescentados": 0,
+    "substituidos": 1,
+    "removidosMantidos": 192,
     "comOrigem": true
   }
 }
