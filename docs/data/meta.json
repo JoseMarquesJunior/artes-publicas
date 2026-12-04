@@ -1,26 +1,26 @@
 {
-  "atualizadoEm": "2026-12-03T14:30:20.155Z",
-  "total": 5859,
-  "totalNovos": 3,
+  "atualizadoEm": "2026-12-04T14:30:14.310Z",
+  "total": 5699,
+  "totalNovos": 0,
   "totalAtualizados": 43,
   "removidos": {
     "antigos": 20,
     "foraDoFiltro": 0,
-    "reprovadosAntigos": 0,
+    "reprovadosAntigos": 160,
     "duplicadosConhecidos": 0
   },
   "migrados": 0,
   "base": {
     "aprovados": 734,
-    "reprovados": 1635,
+    "reprovados": 1475,
     "duvidas": 689,
     "pendentes": 2801
   },
   "porAcionavel": {
-    "aberta": 737,
+    "aberta": 662,
     "fluxo-continuo": 49,
-    "encerrada": 1490,
-    "radar": 3583,
+    "encerrada": 1498,
+    "radar": 3490,
     "prazoDesconhecido": 205
   },
   "porAcionavelAprovados": {
@@ -64,9 +64,9 @@
       "pendente": 2
     },
     "contratacao": {
-      "total": 5384,
+      "total": 5225,
       "S": 536,
-      "N": 1619,
+      "N": 1460,
       "D": 588,
       "pendente": 2641
     },
@@ -78,9 +78,9 @@
       "pendente": 10
     },
     "fomento": {
-      "total": 197,
+      "total": 196,
       "S": 24,
-      "N": 7,
+      "N": 6,
       "D": 51,
       "pendente": 115
     },
@@ -109,7 +109,7 @@
       "observacao": null,
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "naBase": 5379,
+      "naBase": 5220,
       "aprovadosNaBase": 533
     },
     {
@@ -303,14 +303,14 @@
       "observacao": "Desafio JavaScript do Cloudflare: bloqueia IPs de datacenter (GitHub Actions) e o fetch do Node mesmo de IP residencial; de IP residencial o curl passa, por isso viaCurl + bloqueadoNoCI (só no runner próprio). Mantém só editais de MG ou sem estado informado (abrangência nacional).",
       "bloqueadoNoCI": true,
       "puladaNestaExecucao": false,
-      "lidos": 70,
-      "candidatos": 53,
+      "lidos": 69,
+      "candidatos": 52,
       "requisicoes": 2,
       "erro": null,
       "fases": 0,
       "paginas": 2,
-      "novos": 1,
-      "naBase": 49,
+      "novos": 0,
+      "naBase": 48,
       "aprovadosNaBase": 9
     },
     {
@@ -534,20 +534,20 @@
       "bloqueadoNoCI": true,
       "puladaNestaExecucao": false,
       "lidos": 24,
-      "candidatos": 2,
-      "requisicoes": 3,
+      "candidatos": 0,
+      "requisicoes": 1,
       "erro": null,
       "paginasLidas": 1,
-      "linksSeguidos": 2,
-      "jaConhecidos": 20,
-      "editaisExtraidos": 2,
+      "linksSeguidos": 0,
+      "jaConhecidos": 24,
+      "editaisExtraidos": 0,
       "limitados": 0,
       "erros": [],
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
       "custoUsd": 0,
-      "novos": 2,
+      "novos": 0,
       "naBase": 47,
       "aprovadosNaBase": 24
     }
@@ -567,7 +567,7 @@
     "tokensSaida": 0,
     "custoUsd": 0,
     "porTipo": {},
-    "candidatosNestaExecucao": 66,
+    "candidatosNestaExecucao": 63,
     "extracao": {
       "modelo": "claude-haiku-5-5",
       "ativo": false,
@@ -631,7 +631,7 @@
   },
   "periodoPncp": null,
   "retencaoDias": 365,
-  "duracaoSegundos": 13,
+  "duracaoSegundos": 9,
   "instituicoes": {
     "pendentesNestaExecucao": 71,
     "custoPrevistoUsd": 0.0426,
@@ -643,11 +643,11 @@
   "erros": [],
   "errosPorFonte": {},
   "fundidoCom": {
-    "atualizadoEm": "2026-12-03T07:05:46.520Z",
-    "registrosDaBase": 5856,
-    "acrescentados": 3,
-    "substituidos": 2,
-    "removidosMantidos": 0,
+    "atualizadoEm": "2026-12-03T14:30:20.155Z",
+    "registrosDaBase": 5859,
+    "acrescentados": 0,
+    "substituidos": 74,
+    "removidosMantidos": 160,
     "comOrigem": true
   }
 }
