@@ -1,27 +1,27 @@
 {
-  "atualizadoEm": "2026-12-19T11:48:20.052Z",
-  "total": 7146,
-  "totalNovos": 12,
-  "totalAtualizados": 44,
+  "atualizadoEm": "2026-12-20T11:59:09.712Z",
+  "total": 7149,
+  "totalNovos": 5,
+  "totalAtualizados": 43,
   "removidos": {
     "antigos": 4,
     "foraDoFiltro": 0,
     "reprovadosAntigos": 0,
-    "duplicadosConhecidos": 31
+    "duplicadosConhecidos": 28
   },
   "migrados": 0,
   "base": {
     "aprovados": 729,
     "reprovados": 5,
     "duvidas": 689,
-    "pendentes": 5723
+    "pendentes": 5726
   },
   "porAcionavel": {
-    "aberta": 621,
+    "aberta": 623,
     "fluxo-continuo": 51,
-    "encerrada": 1725,
+    "encerrada": 1726,
     "radar": 4749,
-    "prazoDesconhecido": 260
+    "prazoDesconhecido": 262
   },
   "porAcionavelAprovados": {
     "aberta": 97,
@@ -71,18 +71,18 @@
       "pendente": 5478
     },
     "fomento": {
-      "total": 254,
+      "total": 256,
       "S": 23,
       "N": 1,
       "D": 51,
-      "pendente": 179
+      "pendente": 181
     },
     "chamamento": {
-      "total": 96,
+      "total": 97,
       "S": 24,
       "N": 0,
       "D": 35,
-      "pendente": 37
+      "pendente": 38
     },
     "premio": {
       "total": 30,
@@ -169,8 +169,8 @@
       "observacao": null,
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 1,
-      "candidatos": 1,
+      "lidos": 0,
+      "candidatos": 0,
       "requisicoes": 1,
       "erro": null,
       "fases": 0,
@@ -207,14 +207,14 @@
       "observacao": null,
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 8,
-      "candidatos": 8,
-      "requisicoes": 18,
+      "lidos": 0,
+      "candidatos": 0,
+      "requisicoes": 11,
       "erro": null,
-      "diarios": 1,
+      "diarios": 0,
       "periodo": {
-        "de": "2026-12-17",
-        "ate": "2026-12-19",
+        "de": "2026-12-18",
+        "ate": "2026-12-20",
         "dias": 2
       },
       "territorios": [
@@ -227,15 +227,15 @@
           "novos": 0,
           "pulados": 0,
           "semTermos": 0,
-          "erros": 0
+          "erros": 3
         },
         {
           "nome": "Betim",
           "ibge": "3106705",
           "regiao": "Grande BH",
-          "diarios": 1,
-          "trechos": 8,
-          "novos": 8,
+          "diarios": 0,
+          "trechos": 0,
+          "novos": 0,
           "pulados": 0,
           "semTermos": 0,
           "erros": 0
@@ -256,12 +256,29 @@
         "Itabirito",
         "Congonhas"
       ],
-      "erros": [],
+      "erros": [
+        {
+          "janela": "Contagem · \"\"aldir blanc\"\"",
+          "mensagem": "The operation was aborted due to timeout"
+        },
+        {
+          "janela": "Contagem · \"\"paulo gustavo\"\"",
+          "mensagem": "The operation was aborted due to timeout"
+        },
+        {
+          "janela": "Contagem · \"\"chamamento público\" cultura\"",
+          "mensagem": "HTTP 503 em https://api.queridodiario.org.br/gazettes?territory_ids=3118601&querystring=%22chamamento+p%C3%BAblico%22+cultura&published_since=2026-12-18&published_until=2026-12-20&size=50&offset=0&excerpt_size=500&number_of_excerpts=3&sort_by=descending_date"
+        },
+        {
+          "janela": "disjuntor",
+          "mensagem": "API fora do ar: 3 consultas seguidas falharam; fonte abandonada nesta execução"
+        }
+      ],
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
       "custoUsd": 0,
-      "novos": 8,
+      "novos": 0,
       "naBase": 24,
       "aprovadosNaBase": 8
     },
@@ -274,19 +291,19 @@
       "observacao": "API pública da Prodabel (sem token): edições por data → sumário → conteúdo de cada ato. Substitui a cobertura de BH que o Querido Diário perdeu em março de 2026.",
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 273,
-      "candidatos": 6,
-      "requisicoes": 12,
+      "lidos": 186,
+      "candidatos": 4,
+      "requisicoes": 9,
       "erro": null,
-      "edicoes": 3,
-      "atos": 273,
+      "edicoes": 2,
+      "atos": 186,
       "pulados": 1,
       "erros": [],
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
       "custoUsd": 0,
-      "novos": 1,
+      "novos": 0,
       "naBase": 31,
       "aprovadosNaBase": 1
     },
@@ -304,8 +321,8 @@
       "requisicoes": 32,
       "erro": null,
       "periodo": {
-        "de": "2026-12-17",
-        "ate": "2026-12-19",
+        "de": "2026-12-18",
+        "ate": "2026-12-20",
         "dias": 2
       },
       "entidades": [
@@ -608,13 +625,13 @@
       "observacao": null,
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 0,
+      "lidos": 3,
       "candidatos": 0,
       "requisicoes": 1,
       "erro": null,
       "paginasLidas": 1,
       "linksSeguidos": 0,
-      "jaConhecidos": 0,
+      "jaConhecidos": 3,
       "editaisExtraidos": 0,
       "limitados": 0,
       "erros": [],
@@ -795,11 +812,7 @@
       "editaisExtraidos": 1,
       "limitados": 0,
       "erros": [],
-      "extraidos": 0,
-      "relevantes": 0,
-      "duvidas": 0,
-      "custoUsd": 0,
-      "novos": 1,
+      "novos": 0,
       "naBase": 1,
       "aprovadosNaBase": 1
     },
@@ -841,16 +854,16 @@
       "erro": null,
       "paginasLidas": 1,
       "linksSeguidos": 20,
-      "jaConhecidos": 212,
+      "jaConhecidos": 207,
       "editaisExtraidos": 20,
-      "limitados": 68,
+      "limitados": 73,
       "erros": [],
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
       "custoUsd": 0,
-      "novos": 1,
-      "naBase": 220,
+      "novos": 4,
+      "naBase": 222,
       "aprovadosNaBase": 132
     },
     {
@@ -869,7 +882,7 @@
       "fases": 0,
       "paginas": 1,
       "novos": 1,
-      "naBase": 99,
+      "naBase": 100,
       "aprovadosNaBase": 3
     },
     {
@@ -927,7 +940,7 @@
     "aprovados": 0,
     "reprovados": 0,
     "duvidas": 0,
-    "pendentes": 5565,
+    "pendentes": 5566,
     "lotes": 186,
     "lotesFalhos": 186,
     "requisicoes": 186,
@@ -935,7 +948,7 @@
     "tokensSaida": 0,
     "custoUsd": 0,
     "porTipo": {},
-    "candidatosNestaExecucao": 91,
+    "candidatosNestaExecucao": 80,
     "extracao": {
       "modelo": "claude-haiku-5-5",
       "ativo": true,
@@ -943,7 +956,7 @@
       "relevantes": 0,
       "descartados": 0,
       "duvidas": 0,
-      "pendentes": 167,
+      "pendentes": 162,
       "lotes": 21,
       "lotesFalhos": 21,
       "requisicoes": 21,
@@ -994,15 +1007,15 @@
     "descartadosTotal": 769
   },
   "dedup": {
-    "fundidosNestaExecucao": 9,
-    "duplicadosConhecidos": 360
+    "fundidosNestaExecucao": 2,
+    "duplicadosConhecidos": 362
   },
   "periodoPncp": null,
   "retencaoDias": 365,
-  "duracaoSegundos": 760,
+  "duracaoSegundos": 931,
   "instituicoes": {
-    "pendentesNestaExecucao": 119,
-    "custoPrevistoUsd": 0.0714,
+    "pendentesNestaExecucao": 122,
+    "custoPrevistoUsd": 0.0732,
     "tetoUsd": 0.2,
     "descartadosNestaExecucao": 0,
     "descartadosExemplos": []
@@ -1012,6 +1025,22 @@
     {
       "fonte": "pncp",
       "mensagem": "todas as 5 consultas falharam (Hostname/IP does not match certificate's altnames: Host: pncp.gov.br. is not in the cert's altnames: DNS:www.pncp.gov.br)"
+    },
+    {
+      "fonte": "querido-diario",
+      "mensagem": "Contagem · \"\"aldir blanc\"\": The operation was aborted due to timeout"
+    },
+    {
+      "fonte": "querido-diario",
+      "mensagem": "Contagem · \"\"paulo gustavo\"\": The operation was aborted due to timeout"
+    },
+    {
+      "fonte": "querido-diario",
+      "mensagem": "Contagem · \"\"chamamento público\" cultura\": HTTP 503 em https://api.queridodiario.org.br/gazettes?territory_ids=3118601&querystring=%22chamamento+p%C3%BAblico%22+cultura&published_since=2026-12-18&published_until=2026-12-20&size=50&offset=0&excerpt_size=500&number_of_excerpts=3&sort_by=descending_date"
+    },
+    {
+      "fonte": "querido-diario",
+      "mensagem": "disjuntor: API fora do ar: 3 consultas seguidas falharam; fonte abandonada nesta execução"
     },
     {
       "fonte": "html:guignard",
@@ -1024,6 +1053,11 @@
       "total": null,
       "completa": true
     },
+    "querido-diario": {
+      "falhas": 4,
+      "total": 16,
+      "completa": false
+    },
     "html:guignard": {
       "falhas": 1,
       "total": null,
@@ -1031,10 +1065,10 @@
     }
   },
   "fundidoCom": {
-    "atualizadoEm": "2026-12-18T16:45:55.954Z",
-    "registrosDaBase": 7143,
+    "atualizadoEm": "2026-12-19T11:48:20.052Z",
+    "registrosDaBase": 7146,
     "acrescentados": 3,
-    "substituidos": 73,
+    "substituidos": 17,
     "removidosMantidos": 0,
     "comOrigem": true
   }
