@@ -1,27 +1,27 @@
 {
-  "atualizadoEm": "2026-12-24T14:06:51.158Z",
-  "total": 7490,
-  "totalNovos": 2,
-  "totalAtualizados": 38,
+  "atualizadoEm": "2026-12-25T13:43:07.170Z",
+  "total": 7696,
+  "totalNovos": 213,
+  "totalAtualizados": 59,
   "removidos": {
-    "antigos": 6,
+    "antigos": 5,
     "foraDoFiltro": 0,
     "reprovadosAntigos": 0,
-    "duplicadosConhecidos": 42
+    "duplicadosConhecidos": 29
   },
   "migrados": 0,
   "base": {
     "aprovados": 729,
     "reprovados": 5,
     "duvidas": 689,
-    "pendentes": 6067
+    "pendentes": 6273
   },
   "porAcionavel": {
-    "aberta": 577,
+    "aberta": 602,
     "fluxo-continuo": 54,
-    "encerrada": 1849,
-    "radar": 5010,
-    "prazoDesconhecido": 271
+    "encerrada": 1860,
+    "radar": 5180,
+    "prazoDesconhecido": 273
   },
   "porAcionavelAprovados": {
     "aberta": 97,
@@ -56,6 +56,13 @@
     }
   },
   "porTipo": {
+    "contratacao": {
+      "total": 7135,
+      "S": 536,
+      "N": 0,
+      "D": 588,
+      "pendente": 6011
+    },
     "outro": {
       "total": 8,
       "S": 0,
@@ -63,26 +70,19 @@
       "D": 2,
       "pendente": 2
     },
-    "contratacao": {
-      "total": 6932,
-      "S": 536,
-      "N": 0,
-      "D": 588,
-      "pendente": 5808
-    },
     "fomento": {
-      "total": 264,
+      "total": 266,
       "S": 23,
       "N": 1,
       "D": 51,
-      "pendente": 189
+      "pendente": 191
     },
     "chamamento": {
-      "total": 99,
+      "total": 100,
       "S": 24,
       "N": 0,
       "D": 35,
-      "pendente": 40
+      "pendente": 41
     },
     "premio": {
       "total": 31,
@@ -109,12 +109,61 @@
       "observacao": null,
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 0,
-      "candidatos": 0,
-      "requisicoes": 0,
-      "erro": "todas as 5 consultas falharam (Connect Timeout Error (attempted address: pncp.gov.br:443, timeout: 10000ms))",
-      "novos": 0,
-      "naBase": 6927,
+      "lidos": 4109,
+      "candidatos": 223,
+      "requisicoes": 88,
+      "erro": null,
+      "bloqueios429": 2,
+      "periodo": {
+        "de": "2026-12-23",
+        "ate": "2026-12-25",
+        "dias": 2
+      },
+      "modalidades": [
+        {
+          "codigo": 3,
+          "nome": "Concurso",
+          "lidos": 1,
+          "candidatos": 0,
+          "paginas": 1,
+          "falhas": 0
+        },
+        {
+          "codigo": 8,
+          "nome": "Dispensa de licitação",
+          "lidos": 1853,
+          "candidatos": 74,
+          "paginas": 38,
+          "falhas": 0
+        },
+        {
+          "codigo": 9,
+          "nome": "Inexigibilidade",
+          "lidos": 1060,
+          "candidatos": 123,
+          "paginas": 22,
+          "falhas": 0
+        },
+        {
+          "codigo": 12,
+          "nome": "Credenciamento",
+          "lidos": 78,
+          "candidatos": 4,
+          "paginas": 2,
+          "falhas": 0
+        },
+        {
+          "codigo": 6,
+          "nome": "Pregão eletrônico",
+          "lidos": 1117,
+          "candidatos": 22,
+          "paginas": 23,
+          "falhas": 0
+        }
+      ],
+      "erros": [],
+      "novos": 203,
+      "naBase": 7130,
       "aprovadosNaBase": 533
     },
     {
@@ -207,14 +256,14 @@
       "observacao": null,
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 9,
-      "candidatos": 8,
-      "requisicoes": 20,
+      "lidos": 10,
+      "candidatos": 7,
+      "requisicoes": 24,
       "erro": null,
-      "diarios": 1,
+      "diarios": 2,
       "periodo": {
-        "de": "2026-12-22",
-        "ate": "2026-12-24",
+        "de": "2026-12-23",
+        "ate": "2026-12-25",
         "dias": 2
       },
       "territorios": [
@@ -223,21 +272,21 @@
           "ibge": "3118601",
           "regiao": "Grande BH",
           "diarios": 1,
-          "trechos": 9,
-          "novos": 8,
+          "trechos": 6,
+          "novos": 6,
           "pulados": 0,
-          "semTermos": 1,
+          "semTermos": 0,
           "erros": 1
         },
         {
           "nome": "Betim",
           "ibge": "3106705",
           "regiao": "Grande BH",
-          "diarios": 0,
-          "trechos": 0,
-          "novos": 0,
+          "diarios": 1,
+          "trechos": 4,
+          "novos": 1,
           "pulados": 0,
-          "semTermos": 0,
+          "semTermos": 3,
           "erros": 0
         }
       ],
@@ -258,7 +307,7 @@
       ],
       "erros": [
         {
-          "janela": "Contagem · \"\"fundo municipal de incentivo à cultura\"\"",
+          "janela": "Contagem · \"\"edital\" \"artes\"\"",
           "mensagem": "The operation was aborted due to timeout"
         }
       ],
@@ -266,7 +315,7 @@
       "relevantes": 0,
       "duvidas": 0,
       "custoUsd": 0,
-      "novos": 0,
+      "novos": 7,
       "naBase": 24,
       "aprovadosNaBase": 8
     },
@@ -279,19 +328,19 @@
       "observacao": "API pública da Prodabel (sem token): edições por data → sumário → conteúdo de cada ato. Substitui a cobertura de BH que o Querido Diário perdeu em março de 2026.",
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 283,
-      "candidatos": 11,
-      "requisicoes": 17,
+      "lidos": 203,
+      "candidatos": 4,
+      "requisicoes": 9,
       "erro": null,
-      "edicoes": 3,
-      "atos": 283,
-      "pulados": 1,
+      "edicoes": 2,
+      "atos": 203,
+      "pulados": 3,
       "erros": [],
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
       "custoUsd": 0,
-      "novos": 2,
+      "novos": 0,
       "naBase": 34,
       "aprovadosNaBase": 1
     },
@@ -307,7 +356,7 @@
       "lidos": 0,
       "candidatos": 0,
       "requisicoes": 0,
-      "erro": "todas as consultas falharam (Connect Timeout Error (attempted address: www.diariomunicipal.com.br:443, timeout: 10000ms))",
+      "erro": "todas as consultas falharam (certificate has expired)",
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
@@ -325,10 +374,16 @@
       "observacao": "Editais federais do MinC, inclusive os ligados à Lei Rouanet (a Rouanet em si é um mecanismo de incentivo, não um canal de editais).",
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 0,
-      "candidatos": 0,
-      "requisicoes": 0,
-      "erro": "todas as listas falharam ()",
+      "lidos": 1,
+      "candidatos": 1,
+      "requisicoes": 3,
+      "erro": null,
+      "paginasLidas": 2,
+      "linksSeguidos": 1,
+      "jaConhecidos": 0,
+      "editaisExtraidos": 1,
+      "limitados": 0,
+      "erros": [],
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
@@ -348,8 +403,14 @@
       "puladaNestaExecucao": false,
       "lidos": 0,
       "candidatos": 0,
-      "requisicoes": 0,
-      "erro": "todas as listas falharam ()",
+      "requisicoes": 1,
+      "erro": null,
+      "paginasLidas": 1,
+      "linksSeguidos": 0,
+      "jaConhecidos": 0,
+      "editaisExtraidos": 0,
+      "limitados": 0,
+      "erros": [],
       "novos": 0,
       "naBase": 4,
       "aprovadosNaBase": 2
@@ -471,10 +532,16 @@
       "observacao": "Chamadas anuais para exposições nas galerias, residência artística e eventos (inscrições em setembro–novembro). A página fixa https://www.ufmg.br/centrocultural/editais/ só tem PDFs.",
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 0,
+      "lidos": 1,
       "candidatos": 0,
-      "requisicoes": 0,
-      "erro": "todas as listas falharam ()",
+      "requisicoes": 1,
+      "erro": null,
+      "paginasLidas": 1,
+      "linksSeguidos": 0,
+      "jaConhecidos": 1,
+      "editaisExtraidos": 0,
+      "limitados": 0,
+      "erros": [],
       "novos": 0,
       "naBase": 2,
       "aprovadosNaBase": 2
@@ -601,10 +668,16 @@
       "observacao": null,
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 0,
+      "lidos": 1,
       "candidatos": 0,
-      "requisicoes": 0,
-      "erro": "todas as listas falharam (Connect Timeout Error (attempted address: www.jaca.center:443, timeout: 10000ms))",
+      "requisicoes": 1,
+      "erro": null,
+      "paginasLidas": 1,
+      "linksSeguidos": 0,
+      "jaConhecidos": 1,
+      "editaisExtraidos": 0,
+      "limitados": 0,
+      "erros": [],
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
@@ -645,14 +718,14 @@
       "observacao": null,
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 0,
-      "candidatos": 0,
-      "requisicoes": 1,
+      "lidos": 2,
+      "candidatos": 1,
+      "requisicoes": 2,
       "erro": null,
       "paginasLidas": 1,
-      "linksSeguidos": 0,
-      "jaConhecidos": 0,
-      "editaisExtraidos": 0,
+      "linksSeguidos": 1,
+      "jaConhecidos": 1,
+      "editaisExtraidos": 1,
       "limitados": 0,
       "erros": [],
       "extraidos": 0,
@@ -774,16 +847,16 @@
       "erro": null,
       "paginasLidas": 1,
       "linksSeguidos": 20,
-      "jaConhecidos": 210,
+      "jaConhecidos": 211,
       "editaisExtraidos": 20,
-      "limitados": 70,
+      "limitados": 69,
       "erros": [],
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
       "custoUsd": 0,
-      "novos": 0,
-      "naBase": 225,
+      "novos": 2,
+      "naBase": 227,
       "aprovadosNaBase": 132
     },
     {
@@ -795,14 +868,14 @@
       "observacao": "Instância estadual (Secult-CE); muitos editais municipais de PNAB. Entram com UF CE: só aparecem na página com o filtro 'todas' ou nos segmentos enviar obra/residência (Brasil inteiro).",
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 33,
-      "candidatos": 26,
+      "lidos": 34,
+      "candidatos": 27,
       "requisicoes": 1,
       "erro": null,
       "fases": 0,
       "paginas": 1,
-      "novos": 0,
-      "naBase": 101,
+      "novos": 1,
+      "naBase": 102,
       "aprovadosNaBase": 3
     },
     {
@@ -826,10 +899,16 @@
       "observacao": "Salões de Artes Visuais da Bahia (abrangência nacional) e demais editais da Funceb. UF BA: os de enviar obra aparecem no segmento 'Brasil inteiro'.",
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 0,
+      "lidos": 10,
       "candidatos": 0,
-      "requisicoes": 0,
-      "erro": "todas as listas falharam (Connect Timeout Error (attempted address: www.ba.gov.br:443, timeout: 10000ms))",
+      "requisicoes": 1,
+      "erro": null,
+      "paginasLidas": 1,
+      "linksSeguidos": 0,
+      "jaConhecidos": 10,
+      "editaisExtraidos": 0,
+      "limitados": 0,
+      "erros": [],
       "novos": 0,
       "naBase": 0,
       "aprovadosNaBase": 0
@@ -854,15 +933,15 @@
     "aprovados": 0,
     "reprovados": 0,
     "duvidas": 0,
-    "pendentes": 5898,
-    "lotes": 197,
-    "lotesFalhos": 197,
-    "requisicoes": 197,
+    "pendentes": 6102,
+    "lotes": 204,
+    "lotesFalhos": 204,
+    "requisicoes": 204,
     "tokensEntrada": 0,
     "tokensSaida": 0,
     "custoUsd": 0,
     "porTipo": {},
-    "candidatosNestaExecucao": 88,
+    "candidatosNestaExecucao": 306,
     "extracao": {
       "modelo": "claude-haiku-5-5",
       "ativo": true,
@@ -870,10 +949,10 @@
       "relevantes": 0,
       "descartados": 0,
       "duvidas": 0,
-      "pendentes": 169,
-      "lotes": 22,
-      "lotesFalhos": 22,
-      "requisicoes": 22,
+      "pendentes": 178,
+      "lotes": 23,
+      "lotesFalhos": 23,
+      "requisicoes": 23,
       "tokensEntrada": 0,
       "tokensSaida": 0,
       "custoUsd": 0
@@ -918,18 +997,22 @@
   },
   "queridoDiario": {
     "descartadosNestaExecucao": 0,
-    "descartadosTotal": 776
+    "descartadosTotal": 777
   },
   "dedup": {
-    "fundidosNestaExecucao": 0,
-    "duplicadosConhecidos": 390
+    "fundidosNestaExecucao": 7,
+    "duplicadosConhecidos": 397
   },
-  "periodoPncp": null,
+  "periodoPncp": {
+    "de": "2026-12-23",
+    "ate": "2026-12-25",
+    "dias": 2
+  },
   "retencaoDias": 365,
-  "duracaoSegundos": 2639,
+  "duracaoSegundos": 1916,
   "instituicoes": {
-    "pendentesNestaExecucao": 125,
-    "custoPrevistoUsd": 0.075,
+    "pendentesNestaExecucao": 127,
+    "custoPrevistoUsd": 0.0762,
     "tetoUsd": 0.2,
     "descartadosNestaExecucao": 0,
     "descartadosExemplos": []
@@ -937,48 +1020,19 @@
   "avisos": [],
   "erros": [
     {
-      "fonte": "pncp",
-      "mensagem": "todas as 5 consultas falharam (Connect Timeout Error (attempted address: pncp.gov.br:443, timeout: 10000ms))"
-    },
-    {
       "fonte": "querido-diario",
-      "mensagem": "Contagem · \"\"fundo municipal de incentivo à cultura\"\": The operation was aborted due to timeout"
+      "mensagem": "Contagem · \"\"edital\" \"artes\"\": The operation was aborted due to timeout"
     },
     {
       "fonte": "amm",
-      "mensagem": "todas as consultas falharam (Connect Timeout Error (attempted address: www.diariomunicipal.com.br:443, timeout: 10000ms))"
-    },
-    {
-      "fonte": "minc",
-      "mensagem": "todas as listas falharam ()"
-    },
-    {
-      "fonte": "funarte",
-      "mensagem": "todas as listas falharam ()"
-    },
-    {
-      "fonte": "html:cc-ufmg",
-      "mensagem": "todas as listas falharam ()"
+      "mensagem": "todas as consultas falharam (certificate has expired)"
     },
     {
       "fonte": "html:guignard",
       "mensagem": "todas as listas falharam (HTTP 403)"
-    },
-    {
-      "fonte": "html:jaca",
-      "mensagem": "todas as listas falharam (Connect Timeout Error (attempted address: www.jaca.center:443, timeout: 10000ms))"
-    },
-    {
-      "fonte": "html:funceb",
-      "mensagem": "todas as listas falharam (Connect Timeout Error (attempted address: www.ba.gov.br:443, timeout: 10000ms))"
     }
   ],
   "errosPorFonte": {
-    "pncp": {
-      "falhas": 1,
-      "total": null,
-      "completa": true
-    },
     "querido-diario": {
       "falhas": 1,
       "total": 16,
@@ -989,42 +1043,17 @@
       "total": null,
       "completa": true
     },
-    "minc": {
-      "falhas": 1,
-      "total": null,
-      "completa": true
-    },
-    "funarte": {
-      "falhas": 1,
-      "total": null,
-      "completa": true
-    },
-    "html:cc-ufmg": {
-      "falhas": 1,
-      "total": null,
-      "completa": true
-    },
     "html:guignard": {
-      "falhas": 1,
-      "total": null,
-      "completa": true
-    },
-    "html:jaca": {
-      "falhas": 1,
-      "total": null,
-      "completa": true
-    },
-    "html:funceb": {
       "falhas": 1,
       "total": null,
       "completa": true
     }
   },
   "fundidoCom": {
-    "atualizadoEm": "2026-12-23T14:30:17.906Z",
-    "registrosDaBase": 7488,
-    "acrescentados": 2,
-    "substituidos": 49,
+    "atualizadoEm": "2026-12-24T14:06:51.158Z",
+    "registrosDaBase": 7490,
+    "acrescentados": 206,
+    "substituidos": 23,
     "removidosMantidos": 0,
     "comOrigem": true
   }
