@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-28T17:45:14.344Z",
+  "atualizadoEm": "2026-12-28T17:48:54.788Z",
   "total": 7715,
-  "totalNovos": 2,
+  "totalNovos": 0,
   "totalAtualizados": 7,
   "removidos": {
     "antigos": 4,
@@ -306,7 +306,7 @@
       "lidos": 0,
       "candidatos": 0,
       "requisicoes": 0,
-      "erro": "Command failed: curl -sS -L --max-time 90 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 -H Accept: application/json -w \n%{http_code} https://mapa.cultura.gov.br/api/opportunity/find?%40select=id%2Cname%2CshortDescription%2CregistrationFrom%2CregistrationTo%2CcreateTimestamp%2CpublishTimestamp%2Cstatus%2CsingleUrl%2CprojectName%2CisContinuousFlow%2Cterms%2Cparent%2CisOpportunityPhase%2Cowner.name%2Cowner.En_Estado%2Cowner.En_Municipio%2CownerEntity.name&registrationTo=GTE%282026-12-21%29&%40order=registrationTo+ASC&%40limit=50&%40page=2\ncurl: (28) Operation timed out after 90002 milliseconds with 0 bytes received\r\n",
+      "erro": "Command failed: curl -sS -L --max-time 90 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 -H Accept: application/json -w \n%{http_code} https://mapa.cultura.gov.br/api/opportunity/find?%40select=id%2Cname%2CshortDescription%2CregistrationFrom%2CregistrationTo%2CcreateTimestamp%2CpublishTimestamp%2Cstatus%2CsingleUrl%2CprojectName%2CisContinuousFlow%2Cterms%2Cparent%2CisOpportunityPhase%2Cowner.name%2Cowner.En_Estado%2Cowner.En_Municipio%2CownerEntity.name&registrationTo=GTE%282026-12-21%29&%40order=registrationTo+ASC&%40limit=50&%40page=1\ncurl: (28) Operation timed out after 90008 milliseconds with 0 bytes received\r\n",
       "novos": 0,
       "naBase": 49,
       "aprovadosNaBase": 9
@@ -532,20 +532,20 @@
       "bloqueadoNoCI": true,
       "puladaNestaExecucao": false,
       "lidos": 24,
-      "candidatos": 2,
-      "requisicoes": 3,
+      "candidatos": 0,
+      "requisicoes": 1,
       "erro": null,
       "paginasLidas": 1,
-      "linksSeguidos": 2,
-      "jaConhecidos": 20,
-      "editaisExtraidos": 2,
+      "linksSeguidos": 0,
+      "jaConhecidos": 24,
+      "editaisExtraidos": 0,
       "limitados": 0,
       "erros": [],
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
       "custoUsd": 0,
-      "novos": 2,
+      "novos": 0,
       "naBase": 58,
       "aprovadosNaBase": 24
     }
@@ -565,7 +565,7 @@
     "tokensSaida": 0,
     "custoUsd": 0,
     "porTipo": {},
-    "candidatosNestaExecucao": 13,
+    "candidatosNestaExecucao": 11,
     "extracao": {
       "modelo": "claude-haiku-5-5",
       "ativo": false,
@@ -629,7 +629,7 @@
   },
   "periodoPncp": null,
   "retencaoDias": 365,
-  "duracaoSegundos": 188,
+  "duracaoSegundos": 99,
   "instituicoes": {
     "pendentesNestaExecucao": 129,
     "custoPrevistoUsd": 0.0774,
@@ -641,7 +641,7 @@
   "erros": [
     {
       "fonte": "mapas:nacional",
-      "mensagem": "Command failed: curl -sS -L --max-time 90 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 -H Accept: application/json -w \n%{http_code} https://mapa.cultura.gov.br/api/opportunity/find?%40select=id%2Cname%2CshortDescription%2CregistrationFrom%2CregistrationTo%2CcreateTimestamp%2CpublishTimestamp%2Cstatus%2CsingleUrl%2CprojectName%2CisContinuousFlow%2Cterms%2Cparent%2CisOpportunityPhase%2Cowner.name%2Cowner.En_Estado%2Cowner.En_Municipio%2CownerEntity.name&registrationTo=GTE%282026-12-21%29&%40order=registrationTo+ASC&%40limit=50&%40page=2\ncurl: (28) Operation timed out after 90002 milliseconds with 0 bytes received\r\n"
+      "mensagem": "Command failed: curl -sS -L --max-time 90 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 -H Accept: application/json -w \n%{http_code} https://mapa.cultura.gov.br/api/opportunity/find?%40select=id%2Cname%2CshortDescription%2CregistrationFrom%2CregistrationTo%2CcreateTimestamp%2CpublishTimestamp%2Cstatus%2CsingleUrl%2CprojectName%2CisContinuousFlow%2Cterms%2Cparent%2CisOpportunityPhase%2Cowner.name%2Cowner.En_Estado%2Cowner.En_Municipio%2CownerEntity.name&registrationTo=GTE%282026-12-21%29&%40order=registrationTo+ASC&%40limit=50&%40page=1\ncurl: (28) Operation timed out after 90008 milliseconds with 0 bytes received\r\n"
     }
   ],
   "errosPorFonte": {
@@ -652,9 +652,9 @@
     }
   },
   "fundidoCom": {
-    "atualizadoEm": "2026-12-28T16:00:05.119Z",
-    "registrosDaBase": 7713,
-    "acrescentados": 2,
+    "atualizadoEm": "2026-12-28T17:45:14.344Z",
+    "registrosDaBase": 7715,
+    "acrescentados": 0,
     "substituidos": 0,
     "removidosMantidos": 0,
     "comOrigem": true
