@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-27T12:57:38.295Z",
-  "total": 7698,
-  "totalNovos": 1,
-  "totalAtualizados": 40,
+  "atualizadoEm": "2026-12-28T16:00:05.119Z",
+  "total": 7713,
+  "totalNovos": 15,
+  "totalAtualizados": 18,
   "removidos": {
-    "antigos": 4,
+    "antigos": 0,
     "foraDoFiltro": 0,
     "reprovadosAntigos": 0,
     "duplicadosConhecidos": 28
@@ -14,13 +14,13 @@
     "aprovados": 728,
     "reprovados": 5,
     "duvidas": 689,
-    "pendentes": 6276
+    "pendentes": 6291
   },
   "porAcionavel": {
-    "aberta": 601,
+    "aberta": 605,
     "fluxo-continuo": 54,
-    "encerrada": 1860,
-    "radar": 5183,
+    "encerrada": 1861,
+    "radar": 5193,
     "prazoDesconhecido": 272
   },
   "porAcionavelAprovados": {
@@ -56,19 +56,19 @@
     }
   },
   "porTipo": {
+    "contratacao": {
+      "total": 7153,
+      "S": 536,
+      "N": 0,
+      "D": 588,
+      "pendente": 6029
+    },
     "outro": {
       "total": 8,
       "S": 0,
       "N": 4,
       "D": 2,
       "pendente": 2
-    },
-    "contratacao": {
-      "total": 7138,
-      "S": 536,
-      "N": 0,
-      "D": 588,
-      "pendente": 6014
     },
     "fomento": {
       "total": 266,
@@ -109,14 +109,14 @@
       "observacao": null,
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 76,
-      "candidatos": 4,
-      "requisicoes": 5,
+      "lidos": 470,
+      "candidatos": 16,
+      "requisicoes": 12,
       "erro": null,
       "bloqueios429": 0,
       "periodo": {
-        "de": "2026-12-25",
-        "ate": "2026-12-27",
+        "de": "2026-12-26",
+        "ate": "2026-12-28",
         "dias": 2
       },
       "modalidades": [
@@ -131,23 +131,23 @@
         {
           "codigo": 8,
           "nome": "Dispensa de licitação",
-          "lidos": 47,
-          "candidatos": 3,
-          "paginas": 1,
+          "lidos": 235,
+          "candidatos": 7,
+          "paginas": 5,
           "falhas": 0
         },
         {
           "codigo": 9,
           "nome": "Inexigibilidade",
-          "lidos": 17,
-          "candidatos": 1,
-          "paginas": 1,
+          "lidos": 82,
+          "candidatos": 8,
+          "paginas": 2,
           "falhas": 0
         },
         {
           "codigo": 12,
           "nome": "Credenciamento",
-          "lidos": 2,
+          "lidos": 3,
           "candidatos": 0,
           "paginas": 1,
           "falhas": 0
@@ -155,15 +155,15 @@
         {
           "codigo": 6,
           "nome": "Pregão eletrônico",
-          "lidos": 10,
-          "candidatos": 0,
-          "paginas": 1,
+          "lidos": 150,
+          "candidatos": 1,
+          "paginas": 3,
           "falhas": 0
         }
       ],
       "erros": [],
-      "novos": 1,
-      "naBase": 7133,
+      "novos": 15,
+      "naBase": 7148,
       "aprovadosNaBase": 533
     },
     {
@@ -258,12 +258,12 @@
       "puladaNestaExecucao": false,
       "lidos": 0,
       "candidatos": 0,
-      "requisicoes": 19,
+      "requisicoes": 26,
       "erro": null,
       "diarios": 0,
       "periodo": {
-        "de": "2026-12-25",
-        "ate": "2026-12-27",
+        "de": "2026-12-26",
+        "ate": "2026-12-28",
         "dias": 2
       },
       "territorios": [
@@ -276,7 +276,7 @@
           "novos": 0,
           "pulados": 0,
           "semTermos": 0,
-          "erros": 1
+          "erros": 2
         },
         {
           "nome": "Betim",
@@ -307,8 +307,12 @@
       ],
       "erros": [
         {
-          "janela": "Contagem · \"\"chamamento público\" cultura\"",
-          "mensagem": "HTTP 520 em https://api.queridodiario.org.br/gazettes?territory_ids=3118601&querystring=%22chamamento+p%C3%BAblico%22+cultura&published_since=2026-12-25&published_until=2026-12-27&size=50&offset=0&excerpt_size=500&number_of_excerpts=3&sort_by=descending_date"
+          "janela": "Contagem · \"\"aldir blanc\"\"",
+          "mensagem": "HTTP 503 em https://api.queridodiario.org.br/gazettes?territory_ids=3118601&querystring=%22aldir+blanc%22&published_since=2026-12-26&published_until=2026-12-28&size=50&offset=0&excerpt_size=500&number_of_excerpts=3&sort_by=descending_date"
+        },
+        {
+          "janela": "Contagem · \"\"paulo gustavo\"\"",
+          "mensagem": "HTTP 503 em https://api.queridodiario.org.br/gazettes?territory_ids=3118601&querystring=%22paulo+gustavo%22&published_since=2026-12-26&published_until=2026-12-28&size=50&offset=0&excerpt_size=500&number_of_excerpts=3&sort_by=descending_date"
         }
       ],
       "extraidos": 0,
@@ -358,8 +362,8 @@
       "requisicoes": 32,
       "erro": null,
       "periodo": {
-        "de": "2026-12-25",
-        "ate": "2026-12-27",
+        "de": "2026-12-26",
+        "ate": "2026-12-28",
         "dias": 2
       },
       "entidades": [
@@ -891,9 +895,9 @@
       "erro": null,
       "paginasLidas": 1,
       "linksSeguidos": 20,
-      "jaConhecidos": 213,
+      "jaConhecidos": 206,
       "editaisExtraidos": 20,
-      "limitados": 67,
+      "limitados": 74,
       "erros": [],
       "extraidos": 0,
       "relevantes": 0,
@@ -912,12 +916,10 @@
       "observacao": "Instância estadual (Secult-CE); muitos editais municipais de PNAB. Entram com UF CE: só aparecem na página com o filtro 'todas' ou nos segmentos enviar obra/residência (Brasil inteiro).",
       "bloqueadoNoCI": false,
       "puladaNestaExecucao": false,
-      "lidos": 30,
-      "candidatos": 24,
-      "requisicoes": 1,
-      "erro": null,
-      "fases": 0,
-      "paginas": 1,
+      "lidos": 0,
+      "candidatos": 0,
+      "requisicoes": 0,
+      "erro": "HTTP 404 (404 Not Found 404 Not Found nginx)",
       "novos": 0,
       "naBase": 102,
       "aprovadosNaBase": 3
@@ -977,7 +979,7 @@
     "aprovados": 0,
     "reprovados": 0,
     "duvidas": 0,
-    "pendentes": 6105,
+    "pendentes": 6120,
     "lotes": 204,
     "lotesFalhos": 204,
     "requisicoes": 204,
@@ -985,7 +987,7 @@
     "tokensSaida": 0,
     "custoUsd": 0,
     "porTipo": {},
-    "candidatosNestaExecucao": 73,
+    "candidatosNestaExecucao": 61,
     "extracao": {
       "modelo": "claude-haiku-5-5",
       "ativo": true,
@@ -1048,12 +1050,12 @@
     "duplicadosConhecidos": 398
   },
   "periodoPncp": {
-    "de": "2026-12-25",
-    "ate": "2026-12-27",
+    "de": "2026-12-26",
+    "ate": "2026-12-28",
     "dias": 2
   },
   "retencaoDias": 365,
-  "duracaoSegundos": 725,
+  "duracaoSegundos": 936,
   "instituicoes": {
     "pendentesNestaExecucao": 127,
     "custoPrevistoUsd": 0.0762,
@@ -1065,16 +1067,24 @@
   "erros": [
     {
       "fonte": "querido-diario",
-      "mensagem": "Contagem · \"\"chamamento público\" cultura\": HTTP 520 em https://api.queridodiario.org.br/gazettes?territory_ids=3118601&querystring=%22chamamento+p%C3%BAblico%22+cultura&published_since=2026-12-25&published_until=2026-12-27&size=50&offset=0&excerpt_size=500&number_of_excerpts=3&sort_by=descending_date"
+      "mensagem": "Contagem · \"\"aldir blanc\"\": HTTP 503 em https://api.queridodiario.org.br/gazettes?territory_ids=3118601&querystring=%22aldir+blanc%22&published_since=2026-12-26&published_until=2026-12-28&size=50&offset=0&excerpt_size=500&number_of_excerpts=3&sort_by=descending_date"
+    },
+    {
+      "fonte": "querido-diario",
+      "mensagem": "Contagem · \"\"paulo gustavo\"\": HTTP 503 em https://api.queridodiario.org.br/gazettes?territory_ids=3118601&querystring=%22paulo+gustavo%22&published_since=2026-12-26&published_until=2026-12-28&size=50&offset=0&excerpt_size=500&number_of_excerpts=3&sort_by=descending_date"
     },
     {
       "fonte": "html:guignard",
       "mensagem": "todas as listas falharam (HTTP 403)"
+    },
+    {
+      "fonte": "mapas:ce",
+      "mensagem": "HTTP 404 (404 Not Found 404 Not Found nginx)"
     }
   ],
   "errosPorFonte": {
     "querido-diario": {
-      "falhas": 1,
+      "falhas": 2,
       "total": 16,
       "completa": false
     },
@@ -1082,12 +1092,17 @@
       "falhas": 1,
       "total": null,
       "completa": true
+    },
+    "mapas:ce": {
+      "falhas": 1,
+      "total": null,
+      "completa": true
     }
   },
   "fundidoCom": {
-    "atualizadoEm": "2026-12-26T12:56:25.474Z",
-    "registrosDaBase": 7697,
-    "acrescentados": 1,
+    "atualizadoEm": "2026-12-27T12:57:38.295Z",
+    "registrosDaBase": 7698,
+    "acrescentados": 15,
     "substituidos": 15,
     "removidosMantidos": 0,
     "comOrigem": true
