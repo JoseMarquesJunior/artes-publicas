@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-28T17:48:54.788Z",
-  "total": 7715,
-  "totalNovos": 0,
-  "totalAtualizados": 7,
+  "atualizadoEm": "2026-12-29T14:30:13.323Z",
+  "total": 7716,
+  "totalNovos": 1,
+  "totalAtualizados": 41,
   "removidos": {
-    "antigos": 4,
+    "antigos": 20,
     "foraDoFiltro": 0,
     "reprovadosAntigos": 0,
     "duplicadosConhecidos": 0
@@ -14,12 +14,12 @@
     "aprovados": 728,
     "reprovados": 5,
     "duvidas": 689,
-    "pendentes": 6293
+    "pendentes": 6294
   },
   "porAcionavel": {
-    "aberta": 607,
+    "aberta": 570,
     "fluxo-continuo": 54,
-    "encerrada": 1861,
+    "encerrada": 1899,
     "radar": 5193,
     "prazoDesconhecido": 274
   },
@@ -71,11 +71,11 @@
       "pendente": 2
     },
     "fomento": {
-      "total": 268,
+      "total": 269,
       "S": 23,
       "N": 1,
       "D": 51,
-      "pendente": 193
+      "pendente": 194
     },
     "chamamento": {
       "total": 100,
@@ -303,12 +303,14 @@
       "observacao": "Desafio JavaScript do Cloudflare: bloqueia IPs de datacenter (GitHub Actions) e o fetch do Node mesmo de IP residencial; de IP residencial o curl passa, por isso viaCurl + bloqueadoNoCI (só no runner próprio). Mantém só editais de MG ou sem estado informado (abrangência nacional).",
       "bloqueadoNoCI": true,
       "puladaNestaExecucao": false,
-      "lidos": 0,
-      "candidatos": 0,
-      "requisicoes": 0,
-      "erro": "Command failed: curl -sS -L --max-time 90 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 -H Accept: application/json -w \n%{http_code} https://mapa.cultura.gov.br/api/opportunity/find?%40select=id%2Cname%2CshortDescription%2CregistrationFrom%2CregistrationTo%2CcreateTimestamp%2CpublishTimestamp%2Cstatus%2CsingleUrl%2CprojectName%2CisContinuousFlow%2Cterms%2Cparent%2CisOpportunityPhase%2Cowner.name%2Cowner.En_Estado%2Cowner.En_Municipio%2CownerEntity.name&registrationTo=GTE%282026-12-21%29&%40order=registrationTo+ASC&%40limit=50&%40page=1\ncurl: (28) Operation timed out after 90008 milliseconds with 0 bytes received\r\n",
-      "novos": 0,
-      "naBase": 49,
+      "lidos": 67,
+      "candidatos": 51,
+      "requisicoes": 2,
+      "erro": null,
+      "fases": 0,
+      "paginas": 2,
+      "novos": 1,
+      "naBase": 50,
       "aprovadosNaBase": 9
     },
     {
@@ -557,7 +559,7 @@
     "aprovados": 0,
     "reprovados": 0,
     "duvidas": 0,
-    "pendentes": 6120,
+    "pendentes": 6121,
     "lotes": 0,
     "lotesFalhos": 0,
     "requisicoes": 0,
@@ -565,7 +567,7 @@
     "tokensSaida": 0,
     "custoUsd": 0,
     "porTipo": {},
-    "candidatosNestaExecucao": 11,
+    "candidatosNestaExecucao": 62,
     "extracao": {
       "modelo": "claude-haiku-5-5",
       "ativo": false,
@@ -629,7 +631,7 @@
   },
   "periodoPncp": null,
   "retencaoDias": 365,
-  "duracaoSegundos": 99,
+  "duracaoSegundos": 9,
   "instituicoes": {
     "pendentesNestaExecucao": 129,
     "custoPrevistoUsd": 0.0774,
@@ -638,24 +640,13 @@
     "descartadosExemplos": []
   },
   "avisos": [],
-  "erros": [
-    {
-      "fonte": "mapas:nacional",
-      "mensagem": "Command failed: curl -sS -L --max-time 90 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 -H Accept: application/json -w \n%{http_code} https://mapa.cultura.gov.br/api/opportunity/find?%40select=id%2Cname%2CshortDescription%2CregistrationFrom%2CregistrationTo%2CcreateTimestamp%2CpublishTimestamp%2Cstatus%2CsingleUrl%2CprojectName%2CisContinuousFlow%2Cterms%2Cparent%2CisOpportunityPhase%2Cowner.name%2Cowner.En_Estado%2Cowner.En_Municipio%2CownerEntity.name&registrationTo=GTE%282026-12-21%29&%40order=registrationTo+ASC&%40limit=50&%40page=1\ncurl: (28) Operation timed out after 90008 milliseconds with 0 bytes received\r\n"
-    }
-  ],
-  "errosPorFonte": {
-    "mapas:nacional": {
-      "falhas": 1,
-      "total": null,
-      "completa": true
-    }
-  },
+  "erros": [],
+  "errosPorFonte": {},
   "fundidoCom": {
-    "atualizadoEm": "2026-12-28T17:45:14.344Z",
+    "atualizadoEm": "2026-12-28T17:48:54.788Z",
     "registrosDaBase": 7715,
-    "acrescentados": 0,
-    "substituidos": 0,
+    "acrescentados": 1,
+    "substituidos": 42,
     "removidosMantidos": 0,
     "comOrigem": true
   }
