@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-31T14:30:15.404Z",
-  "total": 8098,
-  "totalNovos": 3,
-  "totalAtualizados": 42,
+  "atualizadoEm": "2027-01-01T14:30:17.872Z",
+  "total": 8099,
+  "totalNovos": 1,
+  "totalAtualizados": 43,
   "removidos": {
     "antigos": 20,
     "foraDoFiltro": 0,
@@ -14,20 +14,20 @@
     "aprovados": 728,
     "reprovados": 5,
     "duvidas": 689,
-    "pendentes": 6676
+    "pendentes": 6677
   },
   "porAcionavel": {
-    "aberta": 599,
+    "aberta": 590,
     "fluxo-continuo": 54,
-    "encerrada": 1958,
+    "encerrada": 1968,
     "radar": 5487,
     "prazoDesconhecido": 293
   },
   "porAcionavelAprovados": {
-    "aberta": 92,
+    "aberta": 87,
     "fluxo-continuo": 9,
-    "abertasMG": 98,
-    "encerrada": 226,
+    "abertasMG": 94,
+    "encerrada": 231,
     "radar": 401
   },
   "porParticipacao": {
@@ -49,13 +49,20 @@
     },
     "abertasS": {
       "inscrever-projeto": 7,
-      "residencia": 80,
+      "residencia": 76,
       "enviar-obra": 5,
       "formacao": 4,
-      "prestar-servico": 5
+      "prestar-servico": 4
     }
   },
   "porTipo": {
+    "fomento": {
+      "total": 289,
+      "S": 23,
+      "N": 1,
+      "D": 51,
+      "pendente": 214
+    },
     "contratacao": {
       "total": 7511,
       "S": 536,
@@ -69,13 +76,6 @@
       "N": 4,
       "D": 2,
       "pendente": 2
-    },
-    "fomento": {
-      "total": 288,
-      "S": 23,
-      "N": 1,
-      "D": 51,
-      "pendente": 213
     },
     "premio": {
       "total": 34,
@@ -127,7 +127,7 @@
       "erro": null,
       "fases": 0,
       "paginas": 1,
-      "novos": 1,
+      "novos": 0,
       "naBase": 7,
       "aprovadosNaBase": 2
     },
@@ -309,8 +309,8 @@
       "erro": null,
       "fases": 0,
       "paginas": 2,
-      "novos": 0,
-      "naBase": 50,
+      "novos": 1,
+      "naBase": 51,
       "aprovadosNaBase": 9
     },
     {
@@ -508,7 +508,7 @@
       "erro": null,
       "fases": 0,
       "paginas": 1,
-      "novos": 1,
+      "novos": 0,
       "naBase": 13,
       "aprovadosNaBase": 1
     },
@@ -534,20 +534,20 @@
       "bloqueadoNoCI": true,
       "puladaNestaExecucao": false,
       "lidos": 24,
-      "candidatos": 1,
-      "requisicoes": 2,
+      "candidatos": 0,
+      "requisicoes": 1,
       "erro": null,
       "paginasLidas": 1,
-      "linksSeguidos": 1,
-      "jaConhecidos": 22,
-      "editaisExtraidos": 1,
+      "linksSeguidos": 0,
+      "jaConhecidos": 24,
+      "editaisExtraidos": 0,
       "limitados": 0,
       "erros": [],
       "extraidos": 0,
       "relevantes": 0,
       "duvidas": 0,
       "custoUsd": 0,
-      "novos": 1,
+      "novos": 0,
       "naBase": 61,
       "aprovadosNaBase": 24
     }
@@ -559,7 +559,7 @@
     "aprovados": 0,
     "reprovados": 0,
     "duvidas": 0,
-    "pendentes": 6484,
+    "pendentes": 6485,
     "lotes": 0,
     "lotesFalhos": 0,
     "requisicoes": 0,
@@ -567,7 +567,7 @@
     "tokensSaida": 0,
     "custoUsd": 0,
     "porTipo": {},
-    "candidatosNestaExecucao": 65,
+    "candidatosNestaExecucao": 64,
     "extracao": {
       "modelo": "claude-haiku-5-5",
       "ativo": false,
@@ -631,7 +631,7 @@
   },
   "periodoPncp": null,
   "retencaoDias": 365,
-  "duracaoSegundos": 10,
+  "duracaoSegundos": 12,
   "instituicoes": {
     "pendentesNestaExecucao": 138,
     "custoPrevistoUsd": 0.0828,
@@ -643,10 +643,10 @@
   "erros": [],
   "errosPorFonte": {},
   "fundidoCom": {
-    "atualizadoEm": "2026-12-31T14:27:27.679Z",
-    "registrosDaBase": 8095,
-    "acrescentados": 3,
-    "substituidos": 0,
+    "atualizadoEm": "2026-12-31T14:30:15.404Z",
+    "registrosDaBase": 8098,
+    "acrescentados": 1,
+    "substituidos": 10,
     "removidosMantidos": 0,
     "comOrigem": true
   }
